@@ -1,0 +1,13 @@
+streamlit
+opencv-python
+pandas
+numpy
+mysql-connector-python
+torch
+torchvision
+facenet-pytorch
+ultralytics
+streamlit-option-menu
+plotly
+pyyaml
+deep-sort-realtime
